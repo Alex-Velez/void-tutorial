@@ -174,7 +174,7 @@ xbps-install -S greetd tuigreet
 `hx /etc/greetd/config.toml`:
 ```toml
 [terminal]
-vt = 1
+vt = 7
 
 [default_session]
 command = "tuigreet --time --remember --remember-session --cmd nu"
