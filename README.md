@@ -39,6 +39,7 @@ xbps-install -S void-repo-multilib-nonfree
 xbps-install -Suy
 xbps-install -S linux-firmware
 xbps-install -S linux-firmware-amd
+xbps-install -S mesa-dri
 ```
 
 ## Tools
