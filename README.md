@@ -194,7 +194,7 @@ reboot
 
 ```
 xbps-install -Suy alacritty broot fuzzel mako Waybar swaybg wl-clipboard grim slurp swaylock curl xz
-curl -fsSL https://github.com/zen-browser/updates-server/raw/refs/heads/main/install.sh | $SHELL
+curl -fsSL https://github.com/zen-browser/updates-server/raw/refs/heads/main/install.sh | bash
 ```
 
 ## Audio
